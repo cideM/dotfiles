@@ -256,6 +256,12 @@ vim.keymap.set("n", "<BS>", "<C-^>", {
   desc = "Switch to most recent buffer",
 })
 
+-- The builtin explorer only maps "-" inside directory listings; map it
+-- globally so it opens the parent directory from any buffer (see :h dir-mappings).
+vim.keymap.set("n", "-", "<Plug>(nvim-dir-up)", {
+  desc = "Open parent directory",
+})
+
 require("treesitter-context").setup({
   enable = true,
   max_lines = 4,
