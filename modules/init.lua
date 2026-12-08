@@ -391,12 +391,14 @@ end, {
   desc = "Format the buffer with Conform",
 })
 
-require("nvim-treesitter.config").setup({
-  ensure_installed = {},
-  highlight = {
-    enable = true,
-    disable = { "csv", "vimdoc", "gitcommit" },
-  },
+vim.api.nvim_create_autocmd("FileType", {
+  desc = "Start treesitter highlighting",
+  callback = function(args)
+    if vim.tbl_contains({ "csv", "vimdoc", "gitcommit" }, args.match) then
+      return
+    end
+    pcall(vim.treesitter.start, args.buf)
+  end,
 })
 
 vim.keymap.set("n", "<leader>r", function()
