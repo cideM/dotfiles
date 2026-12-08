@@ -39,6 +39,7 @@ in
             conform-nvim
             conjure
             diffview-nvim
+            vista-vim
             fzf-lua
             gitsigns-nvim
             inputs.yui.packages.${pkgs.system}.neovim
