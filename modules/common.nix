@@ -156,13 +156,11 @@
             "--style=minimal"
             # Use the terminal's 16 ANSI colors (our yui palette) instead of
             # fzf's hardcoded 256-color "dark" theme, which it defaults to on a
-            # truecolor terminal. On the selected line, fzf's 16-color scheme
-            # defaults to fg+ = bright-white and bg+ = bright-black; in the yui
-            # light palette both are grays (#909098 on #c9babf), so the text is
-            # unreadable. Pin bg+ to bright-black (palette 8, a subtle gray in
-            # both variants) and fg+ to black (palette 0 = fg), giving readable
-            # contrast in both light and dark: dark-on-gray / light-on-gray.
-            "--color=16,bg+:8,fg+:0"
+            # truecolor terminal. No palette slot is a subtle background in both
+            # yui variants (bright-black is dim text), so the selected line
+            # keeps the terminal's own colors and is marked by bold and the
+            # pointer instead of a shaded background.
+            "--color=16,bg+:-1,fg+:-1:bold"
           ];
         };
       };
