@@ -22,7 +22,6 @@
         claude-code
         coreutils-full
         curl
-        delta
         diffoci
         dua
         dust
@@ -52,6 +51,7 @@
         neomutt
         nh
         nix-output-monitor
+        nixpkgs-review
         nodejs
         oils-for-unix
         openspec
