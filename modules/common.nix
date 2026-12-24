@@ -45,7 +45,6 @@
         jq
         jrnl
         lua
-        micro
         mkdocs
         moreutils
         neomutt

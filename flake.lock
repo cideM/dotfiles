@@ -436,7 +436,7 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1798109938,
+        "lastModified": 1798110028,
         "narHash": "sha256-swlcK65qOSCg25lEMSzB2MoThpkzxwkucRe08oSQHL8=",
         "path": "/Users/fbs/private/yui",
         "type": "path"
